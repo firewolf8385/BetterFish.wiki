@@ -1,8 +1,8 @@
-# Contents
+## Contents
 
 * [Home](https://github.com/firewolf8385/BetterFish/wiki)
 * Setup
 
-## Fish
+### Fish
 * Default Fish
 * Adding Your Own Fish
